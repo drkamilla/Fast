@@ -1,0 +1,14 @@
+Contract on Arc:
+https://testnet.arcscan.app/address/0x1B2b364a3D56BBA46851cC1830E89c5DB8a25Cb3
+
+5 Successful On-Chain Verifications (Different seeds & hashes):
+
+0x2c5f223e18853529de2d969d6aaf18db56bb84c91986fad19759d3945596111f
+
+0xa12d5b64f513ff762b8143aab37bebd80c7a303db5e8310deee736e48952b5bd
+
+0xb68462e595f55a8522910ea3c8bc707e502385438832aee12a4e22fe3b3259b8
+
+0x02b1773d68af05d071fd0f2bda1824a29ff0e3cbbaabdeb45aad45249506fcec
+
+0x7b357b32cfce0163025a143354e693e59d6f94e91e788385d34eb556e7eb1d83
